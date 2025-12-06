@@ -9,4 +9,3 @@
 This project is a frontend-only React app (Vite). Cart state uses Redux Toolkit and persists to localStorage.
 
 
-*/
